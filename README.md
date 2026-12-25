@@ -26,6 +26,8 @@ A formalization of Reinhard Diestel's textbook *Graph Theory* in Lean 4 and Math
 
 This project targets Lean / Mathlib `v4.33.1`. To build locally:
 
+```bash
 lake exe cache get
 lake build
+```
 
